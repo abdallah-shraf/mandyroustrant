@@ -1,0 +1,669 @@
+:root {
+  --boutonsHeader:#D35400;
+  --backgroundDark:#2C3E50;
+  --priseOffers:#F1C40F;
+  --textDark:#333333;
+  --backgroundLight: #FFFFFF;
+  --backgroundSection: #FAF6F2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--backgroundSection);
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+h1, h2, h4 {
+  font-family: "Poppins", sans-serif;
+}
+
+nav {
+  padding: 1rem 2rem;
+  color: var(--backgroundLight);
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+nav .container .logo a {
+  color: var(--boutonsHeader);
+}
+nav .container .bars {
+  display: none;
+}
+@media (max-width: 690px) {
+  nav .container .bars {
+    display: block;
+  }
+}
+nav .container .bars a i {
+  color: var(--priseOffers);
+  font-size: 20px;
+}
+
+nav .container .links ul {
+  display: flex;
+  list-style: none;
+}
+@media (max-width: 690px) {
+  nav .container .links {
+    display: none;
+  }
+  nav .container .links ul {
+    display: block;
+    position: absolute;
+    top: 10%;
+    left: 0%;
+    background-color: rgba(51, 51, 51, 0.6117647059);
+    width: 100vw;
+    text-align: center;
+    z-index: 1000;
+  }
+  nav .container .links ul a {
+    color: var(--boutonsHeader);
+  }
+}
+nav .container .links ul li {
+  margin: 1rem;
+}
+nav .container .links ul li a {
+  color: var(--backgroundLight);
+  font-size: 19px;
+}
+nav .container .links ul li a:hover {
+  color: var(--priseOffers);
+  margin-bottom: 5px;
+}
+@media (max-width: 690px) {
+  nav .container .links ul li a {
+    color: var(--backgroundSection);
+  }
+  nav .container .links ul li a:hover {
+    color: var(--boutonsHeader);
+  }
+}
+nav .container .reserve button {
+  background-color: var(--boutonsHeader);
+  color: var(--backgroundLight);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+nav .container .reserve button:hover {
+  background-color: var(--priseOffers);
+  color: var(--textDark);
+  margin-bottom: 5px;
+  margin-right: 5px;
+}
+@media (max-width: 690px) {
+  nav .container .reserve {
+    display: none;
+  }
+}
+
+header {
+  width: 100vw;
+  height: 50vh;
+}
+header .videoBackground {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+header .videoBackground img {
+  width: 100%;
+  height: 89%;
+  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+header .container {
+  position: relative;
+  transform: translate(0%, 140%);
+  z-index: 1;
+  text-align: center;
+}
+header .container p {
+  font-size: 1rem;
+}
+header .container h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--priseOffers);
+  margin-bottom: 15px;
+}
+@media (max-width: 690px) {
+  header .container h1 {
+    font-size: 1.5rem;
+  }
+}
+header .container p {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  margin-bottom: 15px;
+  color: var(--backgroundLight);
+}
+header .container a {
+  background-color: var(--boutonsHeader);
+  color: var(--backgroundLight);
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+}
+header .container a:hover {
+  background-color: var(--priseOffers);
+  color: var(--textDark);
+}
+
+.choosUs {
+  margin-top: 25%;
+  margin-bottom: 10%;
+  background-color: var(--backgroundSection);
+}
+.choosUs .container {
+  text-align: center;
+}
+.choosUs .container h2 {
+  margin: 20px 0px;
+  color: var(--boutonsHeader);
+  font-size: 2rem;
+}
+.choosUs .container .cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.choosUs .container .cards .card {
+  width: 280px;
+  height: 250px;
+  background-color: var(--backgroundLight);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.choosUs .container .cards .card .icon {
+  font-size: 3rem;
+  margin: 5px 0px;
+}
+.choosUs .container .cards .card .icon i {
+  color: var(--priseOffers);
+}
+.choosUs .container .cards .card h4 {
+  margin: 10px 0px;
+}
+
+.menu {
+  background-color: var(--backgroundLight);
+  padding: 50px 0;
+  margin: 50px 0px;
+  text-align: center;
+}
+.menu .container h2 {
+  color: var(--boutonsHeader);
+}
+.menu .container .filter {
+  width: 40%;
+  margin: 40px auto;
+}
+@media (max-width: 690px) {
+  .menu .container .filter {
+    width: 100%;
+    margin: 20px auto;
+  }
+}
+.menu .container .filter ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.menu .container .filter ul li {
+  position: relative;
+}
+.menu .container .filter ul li button {
+  background-color: var(--boutonsHeader);
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: var(--backgroundLight);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+.menu .container .filter ul li button:hover {
+  background-color: var(--priseOffers);
+  color: var(--textDark);
+  bottom: 10px;
+}
+@media (max-width: 690px) {
+  .menu .container .filter ul li button {
+    padding: 5px 10px;
+  }
+}
+.menu .container .products {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.menu .container .products .product {
+  position: relative;
+  width: 250px;
+  height: 450px;
+  text-align: left;
+  background-color: var(--backgroundSection);
+  border-radius: 10px;
+}
+.menu .container .products .product:hover {
+  position: relative;
+  box-shadow: 0 4px 8px #FAF6F2;
+  bottom: 5px;
+}
+.menu .container .products .product .img {
+  width: 100%;
+  height: 60%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.menu .container .products .product .img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.menu .container .products .product .content {
+  padding: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.menu .container .products .product .content h4 {
+  color: var(--textDark);
+  font-weight: 800;
+  margin: 5px 0;
+}
+.menu .container .products .product .content .disc {
+  font-size: 16px;
+  font-weight: 200;
+  padding: 5px 0px;
+}
+.menu .container .products .product .content .price {
+  color: var(--priseOffers);
+  font-weight: 600;
+}
+
+.offers {
+  margin: 50px 0px;
+}
+.offers .container h2 {
+  text-align: center;
+  font-size: 35px;
+  color: var(--boutonsHeader);
+  margin: 40px auto;
+}
+.offers .container .slider {
+  position: relative;
+  width: 70%;
+  height: 300px;
+  margin: 0px auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 690px) {
+  .offers .container .slider {
+    height: 580px;
+    width: 85%;
+  }
+}
+.offers .container .slider .slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+  background-color: var(--backgroundLight);
+}
+.offers .container .slider .slides .offer-card {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0px auto;
+  height: 300px;
+  border-radius: 20px;
+  background-color: var(--backgroundLight);
+}
+@media (max-width: 690px) {
+  .offers .container .slider .slides .offer-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--backgroundLight);
+    height: 100%;
+  }
+}
+.offers .container .slider .slides .offer-card .img {
+  width: 35%;
+  height: 100%;
+}
+@media (max-width: 690px) {
+  .offers .container .slider .slides .offer-card .img {
+    width: 100%;
+    height: 200px;
+  }
+}
+.offers .container .slider .slides .offer-card .img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px 0px 0px 20px;
+}
+.offers .container .slider .slides .offer-card .content {
+  background-color: var(--backgroundLight);
+}
+@media (max-width: 690px) {
+  .offers .container .slider .slides .offer-card .content {
+    padding: 10px;
+  }
+}
+.offers .container .slider .slides .offer-card .content h4 {
+  font-size: 30px;
+  color: var(--textDark);
+  font-weight: 500;
+  margin: 10px 0px;
+}
+.offers .container .slider .slides .offer-card .content p {
+  color: var(--textDark);
+  margin: 30px 0px;
+}
+.offers .container .slider .slides .offer-card .content .timer {
+  margin: 25px 0px;
+}
+.offers .container .slider .slides .offer-card .content .timer span {
+  color: var(--textDark);
+  background-color: var(--priseOffers);
+  padding: 15px;
+  border-radius: 5px;
+  margin: 10px 0px;
+}
+.offers .container .slider .slides .offer-card .content a {
+  margin: 40px 0px;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: var(--boutonsHeader);
+  color: var(--backgroundSection);
+  transition: all 0.3s ease-in-out;
+}
+.offers .container .slider .slides .offer-card .content a:hover {
+  background-color: var(--priseOffers);
+  color: var(--textDark);
+}
+.offers .container .slider .controls {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+}
+.offers .container .slider .controls .btn {
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 8px 15px;
+  border-radius: 50%;
+  transition: all 0.3s ease-in-out;
+}
+.offers .container .slider .controls .btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.say {
+  background-color: var(--backgroundLight);
+  padding: 20px 0px;
+  text-align: center;
+}
+.say .container h2 {
+  text-align: center;
+  font-size: 30px;
+  color: var(--boutonsHeader);
+  margin: 40px 0px;
+}
+.say .container .slider {
+  position: relative;
+  width: 70%;
+  height: 300px;
+  margin: 0px auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+@media (max-width: 690px) {
+  .say .container .slider {
+    height: 350px;
+    width: 85%;
+  }
+}
+.say .container .slider .slides {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+  background-color: var(--backgroundLight);
+}
+.say .container .slider .slides .card {
+  background-color: var(--backgroundSection);
+  margin: 10px;
+  padding: 40px;
+  border-radius: 10px;
+  color: var(--textDark);
+  min-width: 100%;
+}
+.say .container .slider .slides .card .imag {
+  width: 100px;
+  height: 100px;
+  margin: 0px auto;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.say .container .slider .slides .card .imag img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.say .container .slider .slides .card .content p {
+  margin: 5px 0px;
+}
+.say .container .slider .slides .card .content .name {
+  font-weight: bold;
+}
+
+.contact_Us {
+  margin: 50px 0px;
+  text-align: center;
+}
+.contact_Us .container h2 {
+  color: var(--boutonsHeader);
+  font-size: 35px;
+  margin: 10px auto;
+}
+@media (max-width: 690px) {
+  .contact_Us .container h2 {
+    font-size: 25px;
+  }
+}
+.contact_Us .container .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10%;
+}
+@media (max-width: 690px) {
+  .contact_Us .container .content {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+.contact_Us .container .content .form {
+  width: 40%;
+  height: 100%;
+}
+@media (max-width: 690px) {
+  .contact_Us .container .content .form {
+    width: 80%;
+  }
+}
+.contact_Us .container .content .form .input {
+  margin: 10px auto;
+  text-align: left;
+}
+.contact_Us .container .content .form .input label {
+  display: block;
+  margin-bottom: 5px;
+}
+.contact_Us .container .content .form .input input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid var(--backgroundSection);
+  border-radius: 10px;
+  color: var(--backgroundDark);
+}
+.contact_Us .container .content .form .input input:focus {
+  outline: none;
+  border-color: var(--boutonsHeader);
+}
+.contact_Us .container .content .form .button {
+  direction: ltr;
+}
+.contact_Us .container .content .form .button button {
+  border: none;
+  background-color: var(--boutonsHeader);
+  padding: 10px 20px;
+  color: var(--backgroundLight);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.contact_Us .container .content .form .button button:hover {
+  background-color: var(--priseOffers);
+  color: var(--textDark);
+}
+.contact_Us .container .content .fram {
+  width: 40%;
+  height: 400px;
+}
+@media (max-width: 690px) {
+  .contact_Us .container .content .fram {
+    width: 80%;
+  }
+}
+.contact_Us .container .content .fram iframe {
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  padding: 20px 0;
+  background-color: var(--backgroundDark);
+}
+footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+@media (max-width: 690px) {
+  footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+footer .container ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+@media (max-width: 690px) {
+  footer .container ul {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+footer .container .links ul li a {
+  color: var(--backgroundLight);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+footer .container .links ul li a:hover {
+  color: var(--priseOffers);
+}
+footer .container .copyright p {
+  margin: 5px 0;
+  color: var(--backgroundLight);
+}
+@media (max-width: 690px) {
+  footer .container .copyright p {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+    font-size: small;
+  }
+}
+@media (max-width: 690px) {
+  footer .container .social ul {
+    flex-direction: row;
+    text-align: center;
+  }
+}
+footer .container .social ul li a {
+  font-size: 20px;
+  color: var(--backgroundLight);
+  transition: color 0.3s ease;
+}
+footer .container .social ul li a i {
+  color: var(--backgroundLight);
+  transition: color 0.3s ease;
+}
+footer .container .social ul li a i:hover {
+  color: var(--priseOffers);
+}
+
+.active {
+  display: block !important;
+}/*# sourceMappingURL=style.css.map */

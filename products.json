@@ -1,0 +1,114 @@
+{
+  "products": [
+    {
+      "id": 1,
+      
+      "name": "Chicken Mandi",
+      "description": "Seasoned basmati rice with charcoal grilled chicken",
+      "price": 120,
+      "image": "assets/images/imgesProduct/food/OIP.webp",
+      "category": "0"
+    },
+    {
+      "id": 2,
+
+      "name": "Beef Mandi",
+      "description": "Tender beef cooked with spiced rice",
+      "price": 180,
+      "image": "assets/images/imgesProduct/food/eat1.jpg",
+      "category": "0"
+    },
+    {
+      "id": 3,
+
+      "name": "Grilled Kebab",
+      "description": "Skewers of grilled kebab with special spices and Arabic bread",
+      "price": 90,
+      "image": "assets/images/imgesProduct/food/kbap.webp",
+      "category": "0"
+    },
+    {
+      "id": 4,
+
+      "name": "Grilled Lamb Chops",
+      "description": "Tender lamb chops marinated with spices and grilled to perfection.",
+      "price": 75,
+      "image": "assets/images/imgesProduct/food/tarp.jpg",
+      "category": "0"
+    },
+    {
+      "id": 5,
+
+      "name": "Stuffed pigeons",
+      "description": "Stuffed pigeons with spiced rice and herbs, a delicious authentic taste.",
+      "price": 95,
+      "image": "assets/images/imgesProduct/food/hama.webp",
+      "category": "0"
+    },
+    {
+      "id": 6,
+      
+      "name": "Stuffed Vegetables",
+      "description": "Stuffed mixed vegetables filled with spiced rice, authentic homemade flavor",
+      "price": 65,
+      "image": "assets/images/imgesProduct/food/mhashe.jpg",
+      "category": "0"
+    },
+
+    {
+      "id": 7,
+      
+      "name": "orange juice",
+      "description": "Fresh natural orange juice",
+      "price": 25,
+      "image": "assets/images/imgesProduct/drinks/orang.webp",
+      "category": "1"
+    },
+    {
+      "id": 8,
+
+      "name": "Arabic Coffee",
+      "description": "Traditional Arabic coffee with cardamom",
+      "price": 20,
+      "image": "assets/images/imgesProduct/drinks/cafee.jpg",
+      "category": "1"
+    },
+    {
+      "id": 9,
+
+      "name": "Mint Tea",
+      "description": "Refreshing green tea with mint leaves",
+      "price": 15,
+      "image": "assets/images/imgesProduct/drinks/teea.webp",
+      "category": "1"
+    },
+
+    {
+      "id": 10,
+      
+      "name": "Nablus Kunafa",
+      "description": "Soft kunafa stuffed with cheese and a light syrup",
+      "price": 60,
+      "image": "assets/images/imgesProduct/desart/NablusKunafa.webp",
+      "category": "2"
+    },
+    {
+      "id": 11,
+      
+      "name": "Basbousa",
+      "description":"Traditional semolina basbousa with coconut",
+      "price": 40,
+      "image": "assets/images/imgesProduct/desart/Basbousa.jpg",
+      "category": "2"
+    },
+    {
+      "id": 12,
+
+      "name": "Cheesecake",
+      "description": "Creamy cheesecake with strawberry sauce",
+      "price": 70,
+      "image": "assets/images/imgesProduct/desart/Cheesecake.jpeg",
+      "category": "2"
+    }
+  ]
+}
